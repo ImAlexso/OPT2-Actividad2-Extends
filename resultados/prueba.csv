@@ -1,0 +1,5 @@
+id_producto,nombre,unidades_totales,ingresos_totales,numero_ventas
+4,Donut,10,50.0,1
+3,Huevos,5,12.5,1
+1,Pan,5,50.0,1
+6,Pasta,24,480.0,2

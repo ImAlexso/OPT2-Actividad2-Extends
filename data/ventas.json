@@ -1,0 +1,22 @@
+[
+    {
+        "id_producto":1,
+        "unidades":5
+    },
+    {
+        "id_producto":4,
+        "unidades":10
+    },
+    {
+        "id_producto":6,
+        "unidades":14
+    },
+    {
+        "id_producto":6,
+        "unidades":10
+    },
+    {
+        "id_producto":3,
+        "unidades":5
+    }
+]

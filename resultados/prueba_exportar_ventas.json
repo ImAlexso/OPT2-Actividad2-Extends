@@ -1,0 +1,23 @@
+[
+    {
+        "id_producto":1,
+        "nombre":"Pan",
+        "unidades_totales":5,
+        "ingresos_totales":50.0,
+        "numero_ventas":1
+    },
+    {
+        "id_producto":4,
+        "nombre":"Donut",
+        "unidades_totales":10,
+        "ingresos_totales":50.0,
+        "numero_ventas":1
+    },
+    {
+        "id_producto":6,
+        "nombre":"Pasta",
+        "unidades_totales":24,
+        "ingresos_totales":480.0,
+        "numero_ventas":2
+    }
+]
